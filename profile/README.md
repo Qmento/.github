@@ -43,7 +43,8 @@
 <a name="architecture"></a>
 ## 🏗️ 시스템 아키텍처
 
-![제안서 관리 API, 실시간 세션 서버, AI 워커 및 음성 처리 구조](https://raw.githubusercontent.com/Qmento/.github/main/architecture.png)
+![제안서 관리 API, 실시간 세션 서버, AI 워커 및 음성 처리 구조](https://github.com/user-attachments/assets/fac08f73-0f7d-4f49-9527-d9909c15796a)
+
 
 제안서와 리포트는 REST API로 조회하고, 실시간 음성과 세션 이벤트는 WebSocket으로 주고받습니다. 질문을 주고받는 동안 다른 회차의 채점이 겹쳐도 영향을 줄이도록 실시간 판단과 사후 채점 워커를 분리했습니다.
 
