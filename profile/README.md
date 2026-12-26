@@ -3,6 +3,7 @@
   <h1>Qmento</h1>
   <h3>제안 발표의 마지막 관문, 질의응답까지 연습하세요.</h3>
   <p>내 제안서를 읽은 AI 심사위원 5명과 함께하는 실시간 모의 심사</p>
+  <p>🏆 <strong>SKALA 4기 최종 프로젝트 우수상</strong></p>
   <p><strong>SKALA 4기 · 판교캠퍼스 9반 · Team Qrew</strong><br>2026.11.02 – 2026.12.11　|　6주</p>
   <p><a href="#intro">서비스 소개</a> · <a href="#stack">기술 스택</a> · <a href="#features">주요 기능</a> · <a href="#architecture">아키텍처</a> · <a href="#demo">서비스 화면</a> · <a href="#team">팀원</a> · <a href="#docs">기술 문서</a></p>
 </div>
